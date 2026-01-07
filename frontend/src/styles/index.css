@@ -1,0 +1,22 @@
+body {
+    font-family: "Graphik", sans-serif;
+    background: #f8f9fa;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo img {
+    height: 45px;
+}
+
+section {
+    margin-bottom: 3rem;
+}
